@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OVZ.PRo</title>
+  <link rel="icon" href="../assets/icono.ico">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="contenedor">
+    <h1>OVZ.PRO</h1>
+    <div class="opciones">
+      <label>
+        Calidad:
+        <select id="calidad">
+          <option value="720" selected>720p (Recomendado)</option>
+          <option value="480">480p (Más fluido)</option>
+          <option value="1080">1080p (Pesado)</option>
+        </select>
+      </label>
+      <label>
+        FPS:
+        <select id="fps">
+          <option value="15">15 FPS (Bajo consumo)</option>
+          <option value="24" selected>24 FPS (Equilibrado)</option>
+          <option value="30">30 FPS (Estándar)</option>
+          <option value="60">60 FPS (Mejor Calidad)</option>
+        </select>
+      </label>
+      <label>
+        Formato:
+        <select id="formato">
+          <option value="webm" selected>WebM</option>
+          <option value="mp4">MP4</option>
+          <option value="mkv">MKV</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="audioMic"> Grabar Micrófono</label>
+      <label><input type="checkbox" id="audioSistema" checked> Audio del Sistema</label>
+    </div>
+    <video id="preview" autoplay muted playsinline></video>
+    <div class="controles">
+      <button id="btnIniciar">Iniciar Grabación</button>
+      <button id="btnPausar" disabled>Pausar</button>
+      <button id="btnDetener" disabled>Detener</button>
+      <button id="btnDescargar" disabled>Descargar Video</button>
+    </div>
+    <div id="estado">Listo para grabar.</div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
